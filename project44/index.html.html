@@ -1,0 +1,446 @@
+
+
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<style>
+    *{
+        font-family: "montserrat", sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        line-height: 1.5;
+
+    }
+    html{
+        scroll-behavior: smooth;
+
+    }
+    
+    body{
+        overflow-x: hidden;
+
+    }
+    /* hero-section */
+    .header-cont{
+        background: linear-gradient(to right,blue,#16a08464);
+        width: 100vw;
+        height: 80vh;
+        color: black ;
+        position: relative;
+    }
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:  20px 10%;
+        position: sticky;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 10;
+
+
+    }
+    .nav-links{
+        list-style: none;
+    display: flex;
+    gap: 35px;
+
+    }
+    .nav-link li a{
+        text-decoration: none;
+        color: #fff;
+        font-weight: 500;
+        font-size: 15px;
+        
+    }
+    .nav-links li a:hover{
+        color: #000;
+        background-color: #fff;
+        padding: 10px;
+
+    }
+    .caption{
+        margin: 13% 10%;
+        text-align: center;
+        font-family: 1.2rem;
+        font-weight: 100;
+        
+    }
+    .bg-special{
+        background-color: #fff9c4;
+        color: #333333;
+    }
+    .section-heading{
+        text-align: center;
+        margin: 50px 0px 20px 0px;
+        font-size: 2rem;
+
+
+
+    }
+    .section-heading-border{
+        width: 200px;
+        height: 4px;
+        background-color: slateblue;
+    margin: 0 auto 30px auto;
+
+    }
+    .services{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        text-align: center;
+        padding: 50px;
+
+    }
+    .service{
+        padding: 20px;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+        border-radius: 10px;
+background-color: rgba(0, 76, 255, 0.53);
+    }
+
+    .gallery{
+      
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+box box-shadow
+    }
+    .gallery-item{
+        width: 30%;
+    }
+    .gallery-item:hover{
+
+        transform: scale(1.1);
+
+      transition: o.8s ease-in-out;
+
+
+
+
+}
+.gallerry-item img{
+    width: 100%;
+    height: 100px;
+    border-radius: 100px;
+}
+
+.testimonials{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding: 50px;
+}
+.testimonial-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.testimonial{
+    background-color: #f9f9f9;
+    border: 1px solid #c9c9c9;
+    border-radius: 10px;
+    padding: 20px;
+}
+.teams{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding: 50px;
+
+}
+.team img{
+    width: 300px;
+    border-radius: 10px;
+    
+    
+}
+.footer-cont{
+    background-color: rgba(0, 4, 255, 0.358);
+    color: black;
+    text-align: center;
+    padding: 50px;
+    
+    display: flex;
+    justify-content: space-between;
+}
+</style>
+<body>
+    <!--hero-section-->
+    <header class="header-cont">
+    
+        <nav class="navbar">
+            <div class="logo">
+                 <h2>ARTISTRY HAVEN</h2>  
+        
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">home</a></lil>
+                <li><a href="#gallery">gallery</a></li>
+                <li><a href="#team">our team</a></lil>
+                <li><a href="contact.html">contact</a></lil>
+                
+
+   </ul>
+        </nav>
+        <div class="caption">
+            <h1><spam class="bg-special">Dive into a word </spam>Were colors come alive and
+             <span class="bg-special"> Imagination comes to reality</span></h1>
+        </div>
+
+    
+    </header>
+            
+    <!--services section-->
+    <section class="services-cont">
+        <h2 class="section-heading">our services</h2>
+        <div class="section-heading-border"></div>
+        <div class="services">
+
+            <div class="service">
+                <div class="service-icon">
+            <img src="painting.jpg">
+                </div> 
+        <h3>painting</h3>
+        <p>explore a vibrant collection of painting that captures the essence of creativity and emotions</p>
+            </div>
+
+    
+    
+            
+        
+        
+             <div class="service">
+                <div class="service-icon">
+            <img src="sculptor.jpg">
+              </div>
+        
+        <h3>sculpture</h3>
+        <p>discover intricate sculpture thar brings form and texture to live showcasing arstistic mastery</p>
+            </div>
+
+        
+            
+             <div class="service">
+                <div class="service-icon">
+            <img src="digital painting.jpg">
+            
+        </div>
+        <h3>digital arrt</h3>
+        <p>discover intricate sculpture thar brings form and texture to live showcasing arstistic mastery</p>
+            </div>
+
+
+        </section>
+
+
+            <!--gallery section-->
+            <section class="gallery-cont" id="gallery">
+
+                <h2 class="section-heading">Gallery</h2>
+
+                <div class="section-heading-border"></div>
+
+                  <div class="gallery">
+
+         <div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art 1.jpg" alt="art 1">
+
+    </a>
+
+   </div>
+
+
+   <div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art2.jpg" alt="art 2">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art3.jpg" alt="art 3">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art4.jpg" alt="art 4">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art5.jpg" alt="art 5">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art6.jpg" alt="art 6">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art7.jpg" alt="art 7">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art8.jpg" alt="art 8">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art9.jpg" alt="art 9">
+
+    </a>
+
+</div>
+
+<div class="gallery-item">
+
+    <a href="" target="blank">
+
+        <img src="art10.jpg" alt="art 10">
+
+    </a>
+
+</div>
+
+
+
+
+
+ 
+
+
+
+
+      </div>
+
+         
+    
+    </section>
+
+    <!-- Testomonials section -->
+        <section class="testimonials-cont">
+            <h2 class="section-heading">What Our Clients Say</h2>
+                <div class="section-heading-border"></div>
+    
+            <div class="testimonials">
+                <div class="testimonial">
+                    <img src="img44.jpg" alt="" class="testimonial-img">
+                    <p>"Artistry Haven transformed my living space with their stunning paintings. Truly a haven for art lovers!"</p>
+                    <h4>- Sarah L.</h4>
+                </div>
+    
+                <div class="testimonial">
+                    <img src="cm2.jpg" alt="" class="testimonial-img">
+                    <p>"The sculptures I purchased are exquisite. The craftsmanship and attention to detail are unparalleled."</p>
+                    <h4>- Mark D.</h4>
+                </div>
+    
+                <div class="testimonial">
+                    <img src="cm3.jpg" alt="" class="testimonial-img">
+                    <p>"I was blown away by the digital art collection. The creativity and innovation are truly inspiring."</p>
+                    <h4>- benedeth.</h4>
+                </div>
+            </div>
+        </section>
+       <!-- Testomonials section ends -->
+
+        <!-- Our team section -->
+<section class="team-cont"  id="team">
+ <h2 class="section-heading">Our Team</h2>
+    <div class="section-heading-border"></div>
+     <div class="teams">
+            <div class="team">
+        <img src="tm1.jpg" alt="">
+                <h3>Joseph Lee</h3>
+             <p>Founder</p>
+                </div>
+    <div class="team">
+        <img src="tm2.jpg" alt="">
+            <h3>Anna Lopez</h3>
+            <p>Designer</p>
+                </div>
+        <div class="team">
+        <img src="IMG_1410.JPG" alt="">
+            <h3>Benjamin Dave</h3>
+                    <p>Developer</p>
+                </div>
+            </div>
+         </section>
+         <!-- Our team section ends-->
+
+    
+
+         <!-- footer section -->
+          <footer class="footer-cont">
+            <div class="footer-col">
+                <h2>Artistry Haven</h2>
+            </div>
+
+             <div class="footer-col">
+                <h3>Contact us</h3>
+                <p>778-998-3467</p>
+                <p>artistryhaven@gmail.com</p>
+                <p>10 free st JKL LU</p>
+            </div>
+
+             <div class="footer-col">
+                <h3>Contact us</h3>
+                icons
+            </div>
+          </footer>
+        <!-- footer section ends-->
+
+</body>
+
+
+</html>
